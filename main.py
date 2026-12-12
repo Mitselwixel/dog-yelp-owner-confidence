@@ -1,3 +1,14 @@
+"""Dog Yelp: the dog reviews its owner, four stars.
+
+The joke is the power dynamic read backwards. On paper the human
+is the owner; on the walk he follows behind on a leash and carries
+the poop bag. The docked star is not for the service, which is
+fine, but for calling himself the owner with total confidence.
+
+The bounty gate reads entry.txt from MAKEFUN_OUTPUT_DIR (default
+/output), not stdout, so main() writes the file explicitly.
+"""
+
 import os
 
 ENTRY = (
